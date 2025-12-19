@@ -1,0 +1,8 @@
+openai
+langchain
+faiss-cpu
+tiktoken
+streamlit
+fastapi
+uvicorn
+python-dotenv
